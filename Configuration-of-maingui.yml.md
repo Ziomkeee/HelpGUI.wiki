@@ -43,3 +43,5 @@ GUI:
       - '&7you can buy minerals on the server!'
       action: "minerals"
 ```
+## No action
+If you do not want to call any action, enter `action: "none"`
