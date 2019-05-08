@@ -21,6 +21,9 @@ actions:
     - '%open%otherName'
     - '%send%&7Hey %player%!'
 
+#Command opening the main gui
+cmd: "help"
+
 #Language section
 #%name% refers to the name of the GUI being loaded when the plugin is enabled / restarted
 MSG:
@@ -46,6 +49,8 @@ actions: #This should not be changed because the plugin will stop working
     - '%open%otherName'
     - '%send%&7Hey %player%!'
 ```
+## Command
+`cmd: "help"` you can choose the name of the command which will open GUI
 
 ## Language section
 The section is responsible for displaying texts in the chat or console
