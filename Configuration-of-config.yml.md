@@ -7,7 +7,8 @@ The default appearance of config.yml for version 1.0.0:
 #Actions section
 #%open%GUI_name - opens another GUI
 #%send%message - sends a message to the player
-#%cmd%command - execute console command
+#%cmd-player%command - execute command by player
+#cmd-console%command - execute command by console
 #%player% - player name
 actions:
   first:
@@ -36,7 +37,8 @@ MSG:
 ## Available actions to be called
 `%open%GUI_NAME` Allows you to open a new GUI (those that are in othergui.yml)<br>
 `%send%message` Sends a message to the player<br>
-`%cmd%command` Executes the command that the console calls
+`%cmd-player%command` Execute command by player<br>
+`cmd-console%command` Execute command by console
 
 ## Actions section
 The action section is important because it determines what happens when you click an object in the GUI.
