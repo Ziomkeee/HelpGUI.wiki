@@ -1,4 +1,4 @@
-The default appearance of config.yml for version 1.0.0:
+The default appearance of config.yml
 ```YML
 # HelpGUI
 # Please report bugs here: https://github.com/Ziomkeee/HelpGUI/issues
@@ -35,10 +35,7 @@ MSG:
   load: "GUI %name% has been loaded"
 ```
 ## Available actions to be called
-`%open%GUI_NAME` Allows you to open a new GUI (those that are in othergui.yml)<br>
-`%send%message` Sends a message to the player<br>
-`%cmd-player%command` Execute command by player<br>
-`cmd-console%command` Execute command by console
+Check https://github.com/Ziomkeee/HelpGUI/wiki/Actions
 
 ## Actions section
 The action section is important because it determines what happens when you click an object in the GUI.
